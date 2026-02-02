@@ -67,6 +67,8 @@ Unlike simple rotation formulas that drift, this engine calculates the **geometr
     ```bash
     npm run build
     ```
-
 ---
+
+<img width="881" height="782" alt="example" src="https://github.com/user-attachments/assets/3439871e-25ab-4d53-91be-cd7ef082c8ec" />
+
 *Created with Passion for 3D Math.*
